@@ -10,8 +10,8 @@ Most of my work lives in private repos: software, AI workflows, and custom tooli
 </p>
 
 <p>
-  <img src="https://github.com/TimFux11/TimFux11/blob/main/building.svg#gh-dark-mode-only" width="99%" alt="What I'm building" />
-  <img src="https://github.com/TimFux11/TimFux11/blob/main/building.svg#gh-light-mode-only" width="99%" alt="What I'm building" />
+  <img src="https://github.com/TimFux11/TimFux11/blob/main/building.svg#gh-dark-mode-only" width="99%" alt="What I will slowly open-source" />
+  <img src="https://github.com/TimFux11/TimFux11/blob/main/building.svg#gh-light-mode-only" width="99%" alt="What I will slowly open-source" />
 </p>
 
 <sub>Stats from my own repositories, created with <a href="https://github.com/jstrieb/github-stats">jstrieb/github-stats</a>.</sub>
