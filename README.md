@@ -1,4 +1,6 @@
-# Hi, I'm TimFux11 👋
+# Hi, I'm Tim. I build in private and show how I do it in public.
+
+Most of my work lives in private repos: software, AI workflows, and custom tooling. I share the build logs, the stack, and what actually works along the way.
 
 <img src="https://github.com/TimFux11/github-stats/blob/generated/overview.svg#gh-dark-mode-only" width="100%" alt="GitHub activity" />
 <img src="https://github.com/TimFux11/github-stats/blob/generated/languages.svg#gh-dark-mode-only" width="100%" alt="Most used languages" />
