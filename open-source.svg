@@ -1,0 +1,273 @@
+<svg id="gh-dark-mode-only" width="892" height="486" viewBox="0 0 892 486" xmlns="http://www.w3.org/2000/svg">
+<style>
+#gh-dark-mode-only {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  --bg: #ffffff;
+  --border: #d0d7de;
+  --hairline: #e6ebf1;
+  --guide: #d8dee4;
+  --line: #94a3b8;
+  --title: #1f2328;
+  --text: #1f2328;
+  --muted: #59636e;
+  --faint: #7c858f;
+  --teal: #0d9488;
+  --teal-bg: rgba(13, 148, 136, 0.10);
+  --teal-border: rgba(13, 148, 136, 0.32);
+  --rose: #be123c;
+  --rose-bg: rgba(190, 18, 60, 0.08);
+  --rose-border: rgba(190, 18, 60, 0.28);
+  --amber: #b45309;
+  --amber-bg: rgba(180, 83, 9, 0.09);
+  --amber-border: rgba(180, 83, 9, 0.30);
+}
+
+#gh-dark-mode-only:target {
+  --bg: #0d1117;
+  --border: #30363d;
+  --hairline: #21262d;
+  --guide: #262c36;
+  --line: #484f58;
+  --title: #e6edf3;
+  --text: #e6edf3;
+  --muted: #9da7b3;
+  --faint: #768390;
+  --teal: #2dd4bf;
+  --teal-bg: rgba(45, 212, 191, 0.11);
+  --teal-border: rgba(45, 212, 191, 0.30);
+  --rose: #fb7185;
+  --rose-bg: rgba(251, 113, 133, 0.11);
+  --rose-border: rgba(251, 113, 133, 0.30);
+  --amber: #f59e0b;
+  --amber-bg: rgba(245, 158, 11, 0.11);
+  --amber-border: rgba(245, 158, 11, 0.30);
+}
+
+#background {
+  fill: var(--bg);
+  stroke: var(--border);
+  stroke-width: 1px;
+}
+
+.svg-title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  fill: var(--title);
+}
+
+.svg-sub {
+  font-size: 12px;
+  fill: var(--muted);
+}
+
+.stage-head {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  fill: var(--muted);
+}
+
+.agent {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 600;
+  fill: var(--title);
+}
+
+.agent-queued {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 500;
+  fill: var(--muted);
+}
+
+.node-sub {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  fill: var(--muted);
+}
+
+.node-sub-hi {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  font-weight: 600;
+  fill: var(--title);
+}
+
+.pill-text {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pill-sub {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11px;
+  fill: var(--rose);
+}
+
+.systems {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  color: var(--text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 36px;
+  row-gap: 0;
+}
+
+.item {
+  padding: 13px 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.item.top {
+  padding-top: 10px;
+  border-top: none;
+}
+
+.item-title {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--title);
+  margin-bottom: 4px;
+}
+
+.lang-tag {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-left: 6px;
+}
+
+.item-desc {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.ops-row {
+  border-top: 1px solid var(--hairline);
+  padding-top: 11px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.ops-row strong {
+  color: var(--title);
+  font-weight: 600;
+}
+</style>
+<rect x="0.5" y="0.5" width="891" height="485" rx="10" id="background" />
+
+<!-- Card Header -->
+<text x="22" y="36" class="svg-title">What I'm open-sourcing</text>
+<text x="870" y="36" text-anchor="end" class="svg-sub">coding harness &amp; infra · illustrative workload</text>
+<line x1="22" y1="50" x2="870" y2="50" stroke="var(--hairline)" stroke-width="1" />
+
+<!-- Stage headers & vertical guides -->
+<text x="206" y="74" text-anchor="middle" class="stage-head">ORCHESTRATOR</text>
+<text x="404" y="74" text-anchor="middle" class="stage-head">HOOKS &amp; LINT</text>
+<text x="598" y="74" text-anchor="middle" class="stage-head">DIFF-AWARE CI</text>
+<text x="802" y="74" text-anchor="middle" class="stage-head">MERGE GATE</text>
+
+<line x1="206" y1="86" x2="206" y2="246" stroke="var(--guide)" stroke-width="1" stroke-dasharray="2 4" />
+<line x1="404" y1="86" x2="404" y2="246" stroke="var(--guide)" stroke-width="1" stroke-dasharray="2 4" />
+<line x1="598" y1="86" x2="598" y2="246" stroke="var(--guide)" stroke-width="1" stroke-dasharray="2 4" />
+<line x1="802" y1="86" x2="802" y2="246" stroke="var(--guide)" stroke-width="1" stroke-dasharray="2 4" />
+
+<!-- Lane 1: agent-1 (active / passing path in signature teal) -->
+<circle cx="27" cy="116" r="4" fill="var(--teal)" />
+<text x="40" y="120" class="agent">agent-1</text>
+
+<line x1="112" y1="116" x2="728" y2="116" stroke="var(--teal)" stroke-width="2" />
+<path d="M722 111.5 L729 116 L722 120.5" fill="none" stroke="var(--teal)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+<circle cx="206" cy="116" r="5" fill="var(--bg)" stroke="var(--teal)" stroke-width="2.2" />
+<text x="206" y="138" text-anchor="middle" class="node-sub">slot 1</text>
+
+<circle cx="404" cy="116" r="5" fill="var(--bg)" stroke="var(--teal)" stroke-width="2.2" />
+<text x="404" y="138" text-anchor="middle" class="node-sub">hooks ok</text>
+
+<circle cx="598" cy="116" r="5" fill="var(--bg)" stroke="var(--teal)" stroke-width="2.2" />
+<text x="598" y="138" text-anchor="middle" class="node-sub-hi">4/42 tests</text>
+
+<rect x="734" y="103" width="136" height="26" rx="13" fill="var(--teal-bg)" stroke="var(--teal-border)" stroke-width="1" />
+<text x="802" y="120" text-anchor="middle" class="pill-text" fill="var(--teal)">✓ ready</text>
+
+<!-- Lane 2: agent-2 (caught at merge gate) -->
+<circle cx="27" cy="176" r="4" fill="var(--line)" />
+<text x="40" y="180" class="agent">agent-2</text>
+
+<line x1="112" y1="176" x2="598" y2="176" stroke="var(--line)" stroke-width="1.75" />
+<line x1="598" y1="176" x2="728" y2="176" stroke="var(--rose)" stroke-width="1.75" />
+<path d="M722 171.5 L729 176 L722 180.5" fill="none" stroke="var(--rose)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+
+<circle cx="206" cy="176" r="4.5" fill="var(--bg)" stroke="var(--line)" stroke-width="2" />
+<text x="206" y="198" text-anchor="middle" class="node-sub">slot 2</text>
+
+<circle cx="404" cy="176" r="4.5" fill="var(--bg)" stroke="var(--line)" stroke-width="2" />
+<text x="404" y="198" text-anchor="middle" class="node-sub">hooks ok</text>
+
+<circle cx="598" cy="176" r="4.5" fill="var(--bg)" stroke="var(--line)" stroke-width="2" />
+<text x="598" y="198" text-anchor="middle" class="node-sub">11/42 tests</text>
+
+<rect x="734" y="163" width="136" height="26" rx="13" fill="var(--rose-bg)" stroke="var(--rose-border)" stroke-width="1" />
+<text x="802" y="180" text-anchor="middle" class="pill-text" fill="var(--rose)">× blocked</text>
+<text x="802" y="203" text-anchor="middle" class="pill-sub">test-tamper</text>
+
+<!-- Lane 3: agent-3 (queued on bounded host capacity) -->
+<circle cx="27" cy="234" r="4" fill="none" stroke="var(--amber)" stroke-width="1.8" />
+<text x="40" y="238" class="agent-queued">agent-3</text>
+
+<line x1="112" y1="234" x2="200" y2="234" stroke="var(--amber)" stroke-width="1.7" stroke-dasharray="4 4" />
+<line x1="206" y1="223" x2="206" y2="245" stroke="var(--amber)" stroke-width="2.2" stroke-linecap="round" />
+
+<rect x="220" y="221" width="160" height="26" rx="13" fill="var(--amber-bg)" stroke="var(--amber-border)" stroke-width="1" />
+<text x="300" y="238" text-anchor="middle" class="pill-text" fill="var(--amber)">queued · 2/2 slots</text>
+
+<line x1="388" y1="234" x2="795" y2="234" stroke="var(--guide)" stroke-width="1.25" stroke-dasharray="3 5" />
+<circle cx="802" cy="234" r="3.5" fill="var(--bg)" stroke="var(--guide)" stroke-width="1.5" />
+
+<!-- Divider between diagram and 2x2 systems grid -->
+<line x1="22" y1="262" x2="870" y2="262" stroke="var(--hairline)" stroke-width="1" />
+
+<foreignObject x="22" y="266" width="848" height="206">
+<div xmlns="http://www.w3.org/1999/xhtml" class="systems">
+<div class="grid">
+
+<div class="item top">
+<div class="item-title">Agent &amp; resource orchestration<span class="lang-tag">Rust</span></div>
+<div class="item-desc">Host capacity monitoring, concurrency slots, task caching, and live run-state tracking.</div>
+</div>
+
+<div class="item top">
+<div class="item-title">Agent hooks &amp; static guardrails</div>
+<div class="item-desc">Workspace boundaries, file-size limits, secret protection, and strict TypeScript &amp; Rust rules.</div>
+</div>
+
+<div class="item">
+<div class="item-title">Diff-aware testing &amp; CI</div>
+<div class="item-desc">File-ownership test selection, isolated test environments, and cached runs.</div>
+</div>
+
+<div class="item">
+<div class="item-title">Merge &amp; security gates</div>
+<div class="item-desc">Pre-merge secret scanning, dependency &amp; workflow audits, and test-tampering guards.</div>
+</div>
+
+</div>
+
+<div class="ops-row"><strong>Ops &amp; infra hygiene</strong> — Git-tracked server change logs, peer health watchers, version checks, and scheduled secret sweeps.</div>
+</div>
+</foreignObject>
+</svg>
