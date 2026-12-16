@@ -1,6 +1,6 @@
 # Hi, I'm Tim.
 
-Most of what I build lives in private repos — products, apps, and experiments. Here I'm starting to open-source the coding harness and infrastructure behind how I build them.
+Most of what I build lives in private repos: client work and personal projects. Here I'm starting to open-source the coding harness and infrastructure behind how I build them.
 
 <p>
   <img src="https://github.com/TimFux11/github-stats/blob/generated/overview.svg#gh-dark-mode-only" width="49%" alt="GitHub activity" />
