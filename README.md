@@ -1,6 +1,6 @@
 # Hi, I'm Tim.
 
-I build infrastructure for coding agents — parallel orchestration, diff-aware testing, and merge gates. Most of my work lives in private repos; I'm starting to open-source the reusable pieces here.
+Most of what I build lives in private repos — products, apps, and experiments. Here I'm starting to open-source the coding harness and infrastructure behind how I build them.
 
 <p>
   <img src="https://github.com/TimFux11/github-stats/blob/generated/overview.svg#gh-dark-mode-only" width="49%" alt="GitHub activity" />
