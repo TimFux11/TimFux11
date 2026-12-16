@@ -1,6 +1,6 @@
 # Hi, I'm Tim.
 
-Most of what I build lives in private repos: client work and personal projects. Here I'm starting to open-source the coding harness and infrastructure behind how I build them.
+Most of what I build lives in private repos: client work and personal projects. I'm going to start open-sourcing the coding harness and infrastructure I use so I can build more, and build faster while optimizing for human time.
 
 <p>
   <img src="https://github.com/TimFux11/github-stats/blob/generated/overview.svg#gh-dark-mode-only" width="49%" alt="GitHub activity" />
@@ -10,8 +10,8 @@ Most of what I build lives in private repos: client work and personal projects. 
 </p>
 
 <p>
-  <img src="https://github.com/TimFux11/TimFux11/blob/main/open-source.svg#gh-dark-mode-only" width="99%" alt="What I'm open-sourcing: parallel coding agent harness and infrastructure" />
-  <img src="https://github.com/TimFux11/TimFux11/blob/main/open-source.svg#gh-light-mode-only" width="99%" alt="What I'm open-sourcing: parallel coding agent harness and infrastructure" />
+  <img src="https://github.com/TimFux11/TimFux11/blob/main/open-source.svg#gh-dark-mode-only" width="99%" alt="What I'm going to open-source: parallel coding agent harness and infrastructure" />
+  <img src="https://github.com/TimFux11/TimFux11/blob/main/open-source.svg#gh-light-mode-only" width="99%" alt="What I'm going to open-source: parallel coding agent harness and infrastructure" />
 </p>
 
 <sub>Stats from my own repositories, generated with <a href="https://github.com/jstrieb/github-stats">jstrieb/github-stats</a>.</sub>

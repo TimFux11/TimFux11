@@ -170,7 +170,7 @@
 <rect x="0.5" y="0.5" width="891" height="485" rx="10" id="background" />
 
 <!-- Card Header -->
-<text x="22" y="36" class="svg-title">What I'm open-sourcing</text>
+<text x="22" y="36" class="svg-title">What I'm going to open-source</text>
 <text x="870" y="36" text-anchor="end" class="svg-sub">coding harness &amp; infra · illustrative workload</text>
 <line x1="22" y1="50" x2="870" y2="50" stroke="var(--hairline)" stroke-width="1" />
 
